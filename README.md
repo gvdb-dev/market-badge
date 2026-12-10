@@ -2,16 +2,20 @@
 
 Live stock exchange status badges for READMEs and dashboards.
 
-![NYSE open, closes 16:00 ET](samples/open.svg)
-![SGX lunch break, reopens 13:00 SGT](samples/lunch.svg)
-![LSE closed, opens Monday 08:00 GMT](samples/closed.svg)
-![HKEX holiday, opens Monday 09:30 HKT](samples/holiday.svg)
+[![NYSE status](https://gvdb.dev/badge/nyse.svg)](https://gvdb.dev/apps/marketbell/)
+[![LSE status](https://gvdb.dev/badge/lse.svg)](https://gvdb.dev/apps/marketbell/)
+[![HKEX status](https://gvdb.dev/badge/hkex.svg)](https://gvdb.dev/apps/marketbell/)
+[![SGX status](https://gvdb.dev/badge/sgx.svg)](https://gvdb.dev/apps/marketbell/)
 
-The badges above are still examples. Holidays, half days, lunch breaks and daylight saving are all taken into account.
+These are live. Holidays, half days, lunch breaks and daylight saving are all taken into account, so you may also see:
+
+![SGX lunch break, reopens 13:00 SGT](samples/lunch.svg)
+![HKEX holiday, opens Monday 09:30 HKT](samples/holiday.svg)
+![Nasdaq pre-market, opens 09:30 ET](samples/pre.svg)
 
 ## Status
 
-Beta. The code is ready, but the `gvdb.dev/badge` address below is not live yet.
+Beta, and live at `gvdb.dev/badge`.
 
 ## Use
 
@@ -23,15 +27,15 @@ Beta. The code is ready, but the `gvdb.dev/badge` address below is not live yet.
 <a href="https://gvdb.dev/apps/marketbell/"><img src="https://gvdb.dev/badge/nyse.svg" alt="NYSE status"></a>
 ```
 
-| Exchange | Badge |
-| --- | --- |
-| New York Stock Exchange | `nyse.svg` |
-| Nasdaq | `nasdaq.svg` |
-| London Stock Exchange | `lse.svg` |
-| Xetra, Frankfurt | `xetra.svg` |
-| Tokyo Stock Exchange | `tse.svg` |
-| Hong Kong Exchange | `hkex.svg` |
-| Singapore Exchange | `sgx.svg` |
+| Exchange | Badge | Now |
+| --- | --- | --- |
+| New York Stock Exchange | `nyse.svg` | ![NYSE status](https://gvdb.dev/badge/nyse.svg) |
+| Nasdaq | `nasdaq.svg` | ![Nasdaq status](https://gvdb.dev/badge/nasdaq.svg) |
+| London Stock Exchange | `lse.svg` | ![LSE status](https://gvdb.dev/badge/lse.svg) |
+| Xetra, Frankfurt | `xetra.svg` | ![Xetra status](https://gvdb.dev/badge/xetra.svg) |
+| Tokyo Stock Exchange | `tse.svg` | ![TSE status](https://gvdb.dev/badge/tse.svg) |
+| Hong Kong Exchange | `hkex.svg` | ![HKEX status](https://gvdb.dev/badge/hkex.svg) |
+| Singapore Exchange | `sgx.svg` | ![SGX status](https://gvdb.dev/badge/sgx.svg) |
 
 Add `?times=off` for a shorter badge: ![NYSE open](samples/short.svg)
 
