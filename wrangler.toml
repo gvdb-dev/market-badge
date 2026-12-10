@@ -1,0 +1,10 @@
+name = "market-badge"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Only /badge/* comes here. The rest of gvdb.dev is served by its own Pages project.
+routes = [{ pattern = "gvdb.dev/badge/*", zone_name = "gvdb.dev" }]
+
+[vars]
+# GitHub Pages addresses do not redirect when a repo moves, so change this when marketbell-data does.
+DATA_URL = "https://gemglobalventures.github.io/marketbell-data/sessions.json"

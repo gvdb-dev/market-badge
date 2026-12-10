@@ -1,0 +1,15 @@
+{
+  "name": "market-badge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live stock exchange status badges for READMEs and dashboards",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "samples": "node scripts/samples.js",
+    "dev": "npx wrangler@4.172.1 dev",
+    "deploy": "npx wrangler@4.172.1 deploy"
+  }
+}
