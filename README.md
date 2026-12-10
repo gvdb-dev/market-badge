@@ -48,7 +48,7 @@ Add `?times=off` for a shorter badge: ![NYSE open](samples/short.svg)
 
 ## How it works
 
-A Cloudflare Worker reads the sessions file published by [marketbell-data](https://github.com/gemglobalventures/marketbell-data) and draws an SVG. It has no dependencies. If an exchange's hours are wrong, please report it there.
+A Cloudflare Worker reads the sessions file published by [marketbell-data](https://github.com/gemglobalventures/marketbell-data) and draws an SVG. It has no dependencies. If an exchange's hours are wrong, please [open an issue there](https://github.com/gemglobalventures/marketbell-data/issues).
 
 ```bash
 npm test          # needs Node 22 or later
